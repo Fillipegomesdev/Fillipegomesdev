@@ -15,4 +15,3 @@ Sou estudante de Engenharia de Software (4º semestre) e desenvolvedor Full-Stac
 ### 📫 Conecte-se comigo
 
 * **LinkedIn:** [https://www.linkedin.com/in/fillipe-gomes-4576a317a/]
-* **Portfólio:** [https://fillipegomesdev.github.io/Portfolio_responsivo/]
